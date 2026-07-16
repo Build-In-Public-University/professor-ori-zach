@@ -1,0 +1,26 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Zach",
+  "slug": "zach",
+  "repo": "professor-ori-zach",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 4,
+  "active_days": 2,
+  "first_seen": "2026-04-06T20:08:02.247000+00:00",
+  "last_seen": "2026-04-08T18:01:24.051000+00:00",
+  "top_channels": [
+    {
+      "channel": "🗺️patcon-log",
+      "messages": 3
+    },
+    {
+      "channel": "general",
+      "messages": 1
+    }
+  ],
+  "frequent_mentions": [],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/zach?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.542153+00:00"
+}
